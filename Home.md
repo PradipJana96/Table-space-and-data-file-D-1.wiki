@@ -1,0 +1,18 @@
+1) What is the structure of the Tablespace and Datafile?
+<img width="1643" height="692" alt="image" src="https://github.com/user-attachments/assets/cd94f88c-a64b-475e-af80-5bde75c79e3a" />
+
+2)How many types of view is there for Tablespace and datafile?
+<img width="857" height="378" alt="image" src="https://github.com/user-attachments/assets/7d99dea5-b69e-4193-a0a2-ebd0ee45209f" />
+
+3) For creating a Tablespace the command is?
+<img width="1478" height="97" alt="image" src="https://github.com/user-attachments/assets/75dbfcfa-5458-47ba-94f7-5f30d1241fa2" />
+
+4) What is the command for hiw many file file is present in my database?
+<img width="1055" height="208" alt="image" src="https://github.com/user-attachments/assets/021b2142-e0b0-418e-8886-41e92d8a07ce" />
+
+5) How to create a tablespace?
+<img width="1373" height="335" alt="image" src="https://github.com/user-attachments/assets/4be0691f-e3a6-4be5-a30f-b64451010187" />
+
+6) What is the purpuse of undo tablespace?
+
+For user read consistency
