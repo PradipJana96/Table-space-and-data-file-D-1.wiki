@@ -15,4 +15,14 @@
 
 6) What is the purpuse of undo tablespace?
 
-For user read consistency
+For user read consistency and rollback.
+
+7) How to check a big size tablespace is present or not in my database?
+
+<img width="948" height="832" alt="image" src="https://github.com/user-attachments/assets/da78be64-3a84-4310-adb8-060edde88b53" />
+<img width="587" height="238" alt="image" src="https://github.com/user-attachments/assets/74e736e0-2aef-4790-accf-e480524b8c28" />
+
+8) How to create a big size table space?
+
+
+
