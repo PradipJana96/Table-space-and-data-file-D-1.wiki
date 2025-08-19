@@ -23,6 +23,19 @@ For user read consistency and rollback.
 <img width="587" height="238" alt="image" src="https://github.com/user-attachments/assets/74e736e0-2aef-4790-accf-e480524b8c28" />
 
 8) How to create a big size table space?
+<img width="1527" height="688" alt="image" src="https://github.com/user-attachments/assets/58e1714b-0da7-4f7a-800e-edc9d2c0be2f" />
+
+9) How to add a datafile in table space?
+<img width="1720" height="433" alt="image" src="https://github.com/user-attachments/assets/1c89720d-3bcd-4407-9f99-02a17b363bb8" />
+
+10) How we can increase the size of datafile size?
+<img width="1127" height="107" alt="image" src="https://github.com/user-attachments/assets/fb2928cc-b98c-4431-bf02-afa6061e7dae" />
+
+11) How to create a undo tablespace?
+<img width="1610" height="465" alt="image" src="https://github.com/user-attachments/assets/db034bde-44d4-4f8b-ab87-21d9c1acbd4d" />
+
+12) How to create temp tablespace?
+
 
 
 
